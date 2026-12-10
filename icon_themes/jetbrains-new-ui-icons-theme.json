@@ -21,11 +21,28 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "m": "objective-c",
+                "mm": "objective-c",
+                "applescript": "applescript",
+                "scpt": "applescript",
+                "x": "logos",
+                "xm": "logos",
+                "xi": "logos",
+                "xmi": "logos"
             },
             "file_icons": {
                 "c": {
                     "path": "./icons/c_dark.svg"
+                },
+                "objective-c": {
+                    "path": "./icons/objc_dark.svg"
+                },
+                "applescript": {
+                    "path": "./icons/applescript_dark.svg"
+                },
+                "logos": {
+                    "path": "./icons/logos_dark.svg"
                 },
                 "csharp": {
                     "path": "./icons/csharp_dark.svg"
