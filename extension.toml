@@ -1,5 +1,5 @@
-id = "jetbrains-new-ui-icons"
-name = "JetBrains New UI Icon Theme"
+id = "jetbrains-new-ui-icons-more"
+name = "JetBrains New UI Icons More"
 version = "2.2.1"
 schema_version = 1
 authors = ["ankddev (Andrey)"]
