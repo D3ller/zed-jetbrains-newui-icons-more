@@ -1,10 +1,10 @@
 {
     "$schema": "https://zed.dev/schema/icon_themes/v0.1.0.json",
     "author": "ankddev (Andrey)",
-    "name": "JetBrains New UI Icons Theme",
+    "name": "JetBrains New UI Icons More Theme",
     "themes": [
         {
-            "name": "JetBrains New UI Icons (Dark)",
+            "name": "JetBrains New UI Icons More (Dark)",
             "appearance": "dark",
             "directory_icons": {
                 "collapsed": "./icons/folder_dark.svg",
@@ -22,27 +22,21 @@
                 "mod": "goMod",
                 "sum": "goSum",
                 "work": "goWork",
-                "m": "objective-c",
-                "mm": "objective-c",
+                "m": "objc",
+                "mm": "objcpp",
                 "applescript": "applescript",
                 "scpt": "applescript",
                 "x": "logos",
-                "xm": "logos",
                 "xi": "logos",
-                "xmi": "logos"
+                "xm": "logosCpp",
+                "xmi": "logosCpp"
             },
             "file_icons": {
-                "c": {
-                    "path": "./icons/c_dark.svg"
-                },
-                "objective-c": {
-                    "path": "./icons/objc_dark.svg"
-                },
                 "applescript": {
                     "path": "./icons/applescript_dark.svg"
                 },
-                "logos": {
-                    "path": "./icons/logos_dark.svg"
+                "c": {
+                    "path": "./icons/c_dark.svg"
                 },
                 "csharp": {
                     "path": "./icons/csharp_dark.svg"
@@ -125,11 +119,23 @@
                 "kotlin": {
                     "path": "./icons/kotlin_dark.svg"
                 },
+                "logos": {
+                    "path": "./icons/logos_dark.svg"
+                },
+                "logosCpp": {
+                    "path": "./icons/logosCpp_dark.svg"
+                },
                 "lua": {
                     "path": "./icons/lua.svg"
                 },
                 "makefile": {
                     "path": "./icons/makefile_dark.svg"
+                },
+                "objc": {
+                    "path": "./icons/objc_dark.svg"
+                },
+                "objcpp": {
+                    "path": "./icons/objcpp_dark.svg"
                 },
                 "php": {
                     "path": "./icons/php_dark.svg"
@@ -179,7 +185,7 @@
             }
         },
         {
-            "name": "JetBrains New UI Icons (Light)",
+            "name": "JetBrains New UI Icons More (Light)",
             "appearance": "dark",
             "directory_icons": {
                 "collapsed": "./icons/folder.svg",
@@ -196,9 +202,20 @@
                 "hpp": "hpp",
                 "mod": "goMod",
                 "sum": "goSum",
-                "work": "goWork"
+                "work": "goWork",
+                "m": "objc",
+                "mm": "objcpp",
+                "applescript": "applescript",
+                "scpt": "applescript",
+                "x": "logos",
+                "xi": "logos",
+                "xm": "logosCpp",
+                "xmi": "logosCpp"
             },
             "file_icons": {
+                "applescript": {
+                    "path": "./icons/applescript.svg"
+                },
                 "c": {
                     "path": "./icons/c.svg"
                 },
@@ -283,11 +300,23 @@
                 "kotlin": {
                     "path": "./icons/kotlin.svg"
                 },
+                "logos": {
+                    "path": "./icons/logos.svg"
+                },
+                "logosCpp": {
+                    "path": "./icons/logosCpp.svg"
+                },
                 "lua": {
                     "path": "./icons/lua.svg"
                 },
                 "makefile": {
                     "path": "./icons/makefile.svg"
+                },
+                "objc": {
+                    "path": "./icons/objc.svg"
+                },
+                "objcpp": {
+                    "path": "./icons/objcpp.svg"
                 },
                 "php": {
                     "path": "./icons/php.svg"
