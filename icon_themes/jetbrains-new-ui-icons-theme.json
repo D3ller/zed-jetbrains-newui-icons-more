@@ -29,11 +29,16 @@
                 "x": "logos",
                 "xi": "logos",
                 "xm": "logosCpp",
-                "xmi": "logosCpp"
+                "xmi": "logosCpp",
+                "ino": "arduino",
+                "pde": "arduino"
             },
             "file_icons": {
                 "applescript": {
                     "path": "./icons/applescript_dark.svg"
+                },
+                "arduino": {
+                    "path": "./icons/arduino_dark.svg"
                 },
                 "c": {
                     "path": "./icons/c_dark.svg"
@@ -210,11 +215,16 @@
                 "x": "logos",
                 "xi": "logos",
                 "xm": "logosCpp",
-                "xmi": "logosCpp"
+                "xmi": "logosCpp",
+                "ino": "arduino",
+                "pde": "arduino"
             },
             "file_icons": {
                 "applescript": {
                     "path": "./icons/applescript.svg"
+                },
+                "arduino": {
+                    "path": "./icons/arduino.svg"
                 },
                 "c": {
                     "path": "./icons/c.svg"
